@@ -699,13 +699,13 @@ def main():
     robot = Robot()
     while True:
         print("RCJJ Rescue Line", CFG.VERSION)
-        print("左=校正 / 右=スタート")
+        print("左=スタート / 右=校正")
         if wait_button() == "L":
             robot.calibrate()
         else:
             result = robot.run()
             print("RESULT:", result)
-            print("右ボタンで再スタート")
+            print("左ボタンで再スタート")
             wait_button()
 
 
